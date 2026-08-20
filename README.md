@@ -1,3 +1,5 @@
+
+
 # icarus
 
 LLM-based conversational Telegram bot aiming to mimic human texting behaviour
@@ -25,5 +27,5 @@ https://github.com/Ycmelon/icarus/assets/16069727/9886ceca-6a7a-4203-bfcc-54d4fd
 4. Create a Telegram bot ([message @BotFather](https://t.me/botfather)) and obtain its bot token
 5. Create a [NLP Cloud](https://nlpcloud.com/) account and get your API key
 6. Get your personal Telegram account's user ID (not that of the bot you created earlier) ([message @userinfobot](https://t.me/userinfobot))
-7. Update `.env` with all above information
+7. Update `.env` with all above information, setting `ADMIN_ID` to your personal user ID
 8. Run `main.py`
